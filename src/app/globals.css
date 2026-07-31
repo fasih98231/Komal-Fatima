@@ -1,0 +1,133 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --palette-bg: #0B0B0C;
+  --palette-surface: #141217;
+  --palette-lavender: #E3CAF4;
+  --palette-rose: #CC3366;
+  --palette-slate: #69727D;
+  --palette-charcoal: rgba(11, 11, 11, 0.9);
+  --palette-pink: #FF00F9;
+  --palette-electric: #1A7EFB;
+  --palette-text: #FAFAFA;
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+body {
+  background-color: var(--palette-bg);
+  color: var(--palette-text);
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Premium Styling Makeover: Sharpness, Contrast & High Depth Glassmorphism */
+
+.premium-card {
+  background: rgba(20, 18, 23, 0.7);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(227, 202, 244, 0.08);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.4);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.premium-card:hover {
+  border-color: rgba(227, 202, 244, 0.2);
+  box-shadow: 0 12px 40px 0 rgba(255, 0, 249, 0.04), 0 0 20px 0 rgba(227, 202, 244, 0.03);
+  transform: translateY(-2px);
+}
+
+/* Neon Glows */
+.glow-pink {
+  box-shadow: 0 0 30px -5px rgba(255, 0, 249, 0.15);
+}
+
+.glow-lavender {
+  box-shadow: 0 0 30px -5px rgba(227, 202, 244, 0.15);
+}
+
+.glow-emerald {
+  box-shadow: 0 0 30px -5px rgba(74, 222, 128, 0.15);
+}
+
+/* Animated Gradient Blob Orbs for Premium Background Visuals */
+.orb-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+  z-index: -10;
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.orb {
+  position: absolute;
+  border-radius: 9999px;
+  filter: blur(120px);
+  mix-blend-mode: screen;
+  animation: floatOrb 18s ease-in-out infinite alternate;
+}
+
+.orb-1 {
+  width: 400px;
+  height: 400px;
+  background: radial-gradient(circle, rgba(227, 202, 244, 0.18) 0%, rgba(204, 51, 102, 0) 70%);
+  top: -10%;
+  right: 10%;
+  animation-duration: 20s;
+}
+
+.orb-2 {
+  width: 500px;
+  height: 500px;
+  background: radial-gradient(circle, rgba(255, 0, 249, 0.12) 0%, rgba(26, 126, 251, 0) 70%);
+  bottom: 10%;
+  left: -5%;
+  animation-duration: 25s;
+  animation-delay: -5s;
+}
+
+.orb-3 {
+  width: 350px;
+  height: 350px;
+  background: radial-gradient(circle, rgba(74, 222, 128, 0.08) 0%, rgba(0, 0, 0, 0) 70%);
+  top: 40%;
+  right: -5%;
+  animation-duration: 15s;
+  animation-delay: -2s;
+}
+
+@keyframes floatOrb {
+  0% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(40px, -60px) scale(1.1);
+  }
+  100% {
+    transform: translate(-30px, 40px) scale(0.95);
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--palette-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(105, 114, 125, 0.4);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--palette-lavender);
+}
